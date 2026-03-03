@@ -81,3 +81,26 @@ The following metrics are reported:
 ## 6. Environment Setup
 
 Install dependencies:
+pip install -r requirements.txt
+
+
+---
+
+## 7. How to Run
+
+1. Ensure the dataset file `powerconsumption.csv` is in the root directory.
+2. Run the notebook or script: or open the Jupyter Notebook
+
+## 8. Project Structure
+README.md
+requirements.txt
+notebook.ipynb (or main.py)
+powerconsumption.csv
+
+## 9. Reproducibility Notes
+
+- Time-series splitting preserves chronological order.
+- No future data leakage is introduced.
+- Scaling is performed using training data only.
+- Random states can be fixed for reproducibility if needed.
+
